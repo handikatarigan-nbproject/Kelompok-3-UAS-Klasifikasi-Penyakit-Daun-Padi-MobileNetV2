@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local datasets and archives
+data/raw/
+data/processed/
+*.zip
+
+# Trained model files (upload separately when appropriate)
+models/*.keras
+models/*.h5
+models/*.weights.h5
+
+# Generated experiment outputs
+reports/generated/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
