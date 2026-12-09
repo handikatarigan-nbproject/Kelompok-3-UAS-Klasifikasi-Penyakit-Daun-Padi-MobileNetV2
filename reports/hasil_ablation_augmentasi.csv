@@ -1,0 +1,3 @@
+Eksperimen,Best_validation_accuracy,Best_validation_loss,Epochs_run
+Dengan augmentasi,0.9775596261024475,0.09096812456846237,8
+Tanpa augmentasi,0.9887797832489014,0.0519806444644928,8

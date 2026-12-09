@@ -1,0 +1,29 @@
+{
+  "dataset_id": "Project-AgML/rice_leaf_disease_classification_india",
+  "dataset_license": "CC BY 4.0 — periksa dan cantumkan atribusi dataset",
+  "class_names": [
+    "Bacterialblight",
+    "Blast",
+    "Brownspot",
+    "Tungro"
+  ],
+  "original_images": 5932,
+  "duplicates_removed": 1180,
+  "duplicate_label_conflicts": 0,
+  "clean_images": 4752,
+  "split": {
+    "train": 3326,
+    "validation": 713,
+    "test": 713
+  },
+  "split_seed": 42,
+  "uts_image_size": 96,
+  "mobilenet_input_size": 160,
+  "batch_size": 32,
+  "models": [
+    "MobileNetV2 Feature Extraction",
+    "MobileNetV2 Fine-Tuning"
+  ],
+  "preprocessing": "tf.keras.applications.mobilenet_v2.preprocess_input ([-1, 1])",
+  "note": "Dataset tidak memiliki kelas daun sehat; hasil bukan diagnosis lapangan."
+}

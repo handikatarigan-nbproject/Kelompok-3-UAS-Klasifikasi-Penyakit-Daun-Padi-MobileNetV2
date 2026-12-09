@@ -1,0 +1,3 @@
+learning_rate,dropout_rate,best_validation_loss,best_validation_accuracy,epochs_run
+0.001,0.2,0.10309181362390518,0.9691444635391235,6
+0.0003,0.4,0.2363900989294052,0.9144459962844849,6
